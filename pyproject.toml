@@ -1,0 +1,14 @@
+[project]
+name = "skillmaker"
+version = "0.1.0"
+description = "High-rigor Agent Skill creation, audit, and eval planning toolkit."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "Proprietary" }
+authors = [{ name = "NeedHelp SkillMaker" }]
+
+[project.scripts]
+skillmaker = "skillmaker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["skillmaker*"]

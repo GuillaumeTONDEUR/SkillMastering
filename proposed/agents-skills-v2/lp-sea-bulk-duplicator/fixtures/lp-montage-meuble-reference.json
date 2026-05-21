@@ -1,0 +1,2119 @@
+{
+  "_createdAt": "2025-10-22T08:46:17Z",
+  "_id": "c424c123-fdd7-430f-9f57-6efb5494e767",
+  "_rev": "nNR3Edp0p97mmvh5FQ9jZ6",
+  "_type": "page",
+  "_updatedAt": "2025-12-09T13:32:48Z",
+  "content": [
+    {
+      "_key": "3f576f651605",
+      "_type": "heroV2",
+      "content": "Commodes, lits, armoires, dressing, meubles IKEA (PAX…), meubles TV. Montage rapide par un pro certifié NeedHelp.",
+      "ctas": [
+        {
+          "_key": "579686592c37",
+          "_type": "cta",
+          "route": {
+            "_ref": "fa6f6b16-174b-42f5-944f-3c850cc8e07b",
+            "_type": "reference"
+          },
+          "title": "Obtenir mon devis immédiat",
+          "type": "button_outlined_white"
+        }
+      ],
+      "image": {
+        "_type": "imageWithSizeFit",
+        "asset": {
+          "_ref": "image-773ae564f6d10fc8322e270a0b9fcdd43c0f6f3c-930x704-webp",
+          "_type": "reference"
+        }
+      },
+      "orientation": "right",
+      "reverseColorMode": true,
+      "searchBarBlock": {
+        "hasSearchBar": true,
+        "searchBar": {
+          "_type": "searchBar",
+          "desktopCtaLabel": "🔎",
+          "placeholderLabel": "Monter un meuble , Meuble IKEA , lit, armoire..."
+        }
+      },
+      "subtitle": "Près de chez vous – dès 39 €",
+      "title": "Monteur de meubles",
+      "trustPilotWidgetBlock": {
+        "hasTrustPilotWidget": true,
+        "trustPilotWidget": {
+          "_type": "trustPilotWidget",
+          "locale": "fr-FR"
+        }
+      }
+    },
+    {
+      "_key": "14b1ee0205e0",
+      "_type": "section",
+      "internalTitle": "gain",
+      "rows": [
+        {
+          "_key": "2c2083ca6d3a",
+          "_ref": "7239987e-3a55-4e97-9f30-2c8546deb055",
+          "_type": "commonBlockReference"
+        }
+      ],
+      "title": "Pourquoi choisir NeedHelp ?"
+    },
+    {
+      "_key": "45c7f9077d76",
+      "_type": "section",
+      "internalTitle": "tarif-installation",
+      "rows": [
+        {
+          "_key": "d00b6ed07269",
+          "_type": "columns",
+          "columns": [
+            {
+              "_key": "6419e33eb0cb",
+              "_type": "table",
+              "rows": [
+                {
+                  "_key": "5842ba52-0b13-4e6c-8f1f-2499b651fd58",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Type de meuble\t",
+                    "Exemple de prix moyen de montage €"
+                  ]
+                },
+                {
+                  "_key": "53b80454-2b97-41ce-95aa-8f5849d5a209",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Commode",
+                    "30 - 50"
+                  ]
+                },
+                {
+                  "_key": "0f2fd1cb-85aa-4de9-84df-d3cecf808438",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Armoire\t",
+                    "50 - 100"
+                  ]
+                },
+                {
+                  "_key": "42305a33-8d08-4646-9e32-736137fcbfba",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Lit\t",
+                    "40 - 70"
+                  ]
+                },
+                {
+                  "_key": "a6a62cc2-2481-40ac-b605-5f828f4609af",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Meuble sur mesure\t",
+                    "Sur devis"
+                  ]
+                },
+                {
+                  "_key": "0bcf62e9-bc93-47af-bf88-cfc21b399c60",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Système de rangement modulaire\t",
+                    "150 - 300"
+                  ]
+                },
+                {
+                  "_key": "37362820-34f7-421d-8594-dbf7fc91c55f",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Table\t",
+                    "30 - 80"
+                  ]
+                },
+                {
+                  "_key": "e8535b60-0b6b-4bc3-93cc-c109a57aad99",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Canapé",
+                    "50 - 80"
+                  ]
+                },
+                {
+                  "_key": "2783f760-b007-4523-aa60-753d09bf59ea",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Bibliothèque",
+                    "40 - 70"
+                  ]
+                },
+                {
+                  "_key": "a71dfb9e-51b0-4350-9e15-b3bc71fa9d73",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Dressing",
+                    "150 - 300"
+                  ]
+                },
+                {
+                  "_key": "5ea839af-6808-411b-b811-a1fbeeaf6887",
+                  "_type": "tableRow",
+                  "cells": [
+                    "Meuble TV\t",
+                    "30 - 50"
+                  ]
+                }
+              ]
+            },
+            {
+              "_key": "fa1d6cc1d007",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "fdfd01d049de",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "3644ead6cfa00",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Le coût dépend surtout de la "
+                    },
+                    {
+                      "_key": "3644ead6cfa01",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "complexité du meuble"
+                    },
+                    {
+                      "_key": "3644ead6cfa02",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", de la "
+                    },
+                    {
+                      "_key": "3644ead6cfa03",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "fixation éventuelle au mur"
+                    },
+                    {
+                      "_key": "3644ead6cfa04",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", de l’"
+                    },
+                    {
+                      "_key": "3644ead6cfa05",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "accès"
+                    },
+                    {
+                      "_key": "3644ead6cfa06",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " (étages, ascenseur) et des "
+                    },
+                    {
+                      "_key": "3644ead6cfa07",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "options"
+                    },
+                    {
+                      "_key": "3644ead6cfa08",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " (évacuation des cartons, ajustements)."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "644d8656cc42",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "24a84494833f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\nVous "
+                    },
+                    {
+                      "_key": "3644ead6cfa09",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "publiez gratuitement"
+                    },
+                    {
+                      "_key": "3644ead6cfa010",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " votre demande, vous recevez des "
+                    },
+                    {
+                      "_key": "3644ead6cfa011",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "devis"
+                    },
+                    {
+                      "_key": "3644ead6cfa012",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " de prestataires à proximité et vous "
+                    },
+                    {
+                      "_key": "3644ead6cfa013",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "validez le tarif"
+                    },
+                    {
+                      "_key": "3644ead6cfa014",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " avant toute intervention. Pas de surprise : tout est "
+                    },
+                    {
+                      "_key": "3644ead6cfa015",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "confirmé à l’avance"
+                    },
+                    {
+                      "_key": "3644ead6cfa016",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", en fonction de votre projet."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "490c8dd666f4",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "59a16783f57e",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "d95ee20d3a5d",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "ed38f69b9da9",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "fcf4c326a618",
+                  "_type": "cta",
+                  "route": {
+                    "_ref": "fa6f6b16-174b-42f5-944f-3c850cc8e07b",
+                    "_type": "reference"
+                  },
+                  "title": "Estimer mon prix en 2 minutes",
+                  "type": "button_variant"
+                }
+              ]
+            }
+          ],
+          "size": 2
+        }
+      ],
+      "title": "Des prix clairs, validés avant intervention"
+    },
+    {
+      "_key": "facb7cd52315",
+      "_type": "section",
+      "rows": [
+        {
+          "_key": "1075cbc8d6c6",
+          "_type": "columns",
+          "columns": [
+            {
+              "_key": "f4103e213b4b",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "ceb9a731d01a",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "7f5add8ece5a0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Ce que nos prestataires montent chaque jour"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h2"
+                },
+                {
+                  "_key": "08abfa74add2",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "4e0ca3dc6eb30",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Montage de meuble IKEA"
+                    },
+                    {
+                      "_key": "4e0ca3dc6eb31",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " (PAX, BESTÅ, MALM, BRIMNES, KALLAX…)"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "b03845b46c23",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "96d9651e6bd20",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Assemblage de lit / sommier / cadre"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "3423bf335b6d",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "825347e34f3e0",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Montage d’armoire & dressing"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "dbdd34367255",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "d8961edadc9d0",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Meuble TV & bibliothèque"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "96ad621784d8",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "c0fde723e5f80",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Tables, chaises, commodes"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "9efcf8af4ab8",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "63b284d05ff50",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Systèmes modulaires et meubles sur mesure"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "6bf0ece35503",
+                  "_type": "cta",
+                  "route": {
+                    "_ref": "fa6f6b16-174b-42f5-944f-3c850cc8e07b",
+                    "_type": "reference"
+                  },
+                  "title": "Obtenir mes devis",
+                  "type": "button_variant"
+                }
+              ]
+            },
+            {
+              "_key": "7bc43098bd25",
+              "_type": "imageWithAltText",
+              "alt": "Monteur de meubles qui assemble un caisson",
+              "asset": {
+                "_ref": "image-787c650d457789de92fd011e5dd93f1c88023f7b-930x704-png",
+                "_type": "reference"
+              }
+            }
+          ],
+          "size": 2
+        }
+      ]
+    },
+    {
+      "_key": "eda8b3be1533",
+      "_type": "section",
+      "rows": [
+        {
+          "_key": "7ebf0793450c",
+          "_ref": "1e9ea268-661e-493e-99cf-28e36de5b98e",
+          "_type": "commonBlockReference"
+        }
+      ],
+      "title": "Ils nous font confiance"
+    },
+    {
+      "_key": "930bb4b86d06",
+      "_type": "section",
+      "internalTitle": "photos",
+      "rows": [
+        {
+          "_key": "9d059f17288f",
+          "_type": "tileList",
+          "tiles": [
+            {
+              "_key": "75fc6ced6fa3",
+              "_type": "tile",
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-288c41de847c9b584d97b07439baf487ab00d880-500x500-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            },
+            {
+              "_key": "932a92270d784f89ebb0d866d95b0a84",
+              "_type": "tile",
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-e877a220f4a9ed36cda2f7993d8723cf0ef62195-500x500-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            },
+            {
+              "_key": "d0761c7f568c9cbb604b0a895f77442f",
+              "_type": "tile",
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-bf8964fd496d5005b4f7274db86529fdf0633381-500x500-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            },
+            {
+              "_key": "5d532c445076406f93494a54d6f4b283",
+              "_type": "tile",
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-8528765fcc9425c90ad5d8fee33d78556ac27a7b-500x500-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "00ab4070878b",
+      "_type": "section",
+      "internalTitle": "projet",
+      "rows": [
+        {
+          "_key": "1e8a0d639a3a",
+          "_type": "tileList",
+          "tiles": [
+            {
+              "_key": "b0b93f20a8a1",
+              "_type": "tile",
+              "content": [
+                {
+                  "_key": "3ba7e7919556",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "eaa0bac055a0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Publiez votre demande"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "3aed72f2117f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "12286b2d7fc1",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Sélectionnez une prestation et décrivez votre besoin rapidement."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-d4bbb3e15735f0ea663d8f9e3eef8bfb64187e5f-783x467-svg",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            },
+            {
+              "_key": "20d64ad289011b9b5e6d505cf1bda71e",
+              "_type": "tile",
+              "content": [
+                {
+                  "_key": "3ba7e7919556",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "eaa0bac055a0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Recevez vos devis"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "3aed72f2117f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "12286b2d7fc1",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Les prestataires compétents et à proximité font des offres."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-69dd560ebe1f7bd98bfee40e9a5fb61d08d1e817-1000x800-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            },
+            {
+              "_key": "69106568b40f2c1c850d2f2d4bd547fe",
+              "_type": "tile",
+              "content": [
+                {
+                  "_key": "3ba7e7919556",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "eaa0bac055a0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Réglez votre prestation"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "3aed72f2117f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "12286b2d7fc1",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Choisissez votre mode de règlement ; 100% en ligne ou en main propre."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-34aaef0c4910c4c551e4187d1fa7ea0fdabac647-1000x800-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            },
+            {
+              "_key": "d770ae9fe59197da67650591542ea213",
+              "_type": "tile",
+              "content": [
+                {
+                  "_key": "3ba7e7919556",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "eaa0bac055a0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Notez votre prestataire"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "3aed72f2117f",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "12286b2d7fc1",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Fixez un rendez-vous pour votre projet et notez le travail réalisé."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ],
+              "image": {
+                "_type": "image",
+                "asset": {
+                  "_ref": "image-9de3f1b3a30a193120aa9dd2b96fa8233d0cdab8-1000x1000-png",
+                  "_type": "reference"
+                }
+              },
+              "size": 1
+            }
+          ]
+        },
+        {
+          "_key": "70206e658b35",
+          "_type": "cta",
+          "route": {
+            "_ref": "74532fa9-fad3-41a8-81ec-1dd67a800947",
+            "_type": "reference"
+          },
+          "title": "Démarrer un projet",
+          "type": "button_variant"
+        }
+      ],
+      "title": "Réalisez tous vos projets sur-mesure 📏"
+    },
+    {
+      "_key": "60a3c32685c11c4a7dea5afdb19e2236",
+      "_type": "section",
+      "internalTitle": "professionnel",
+      "rows": [
+        {
+          "_key": "c9e670759e84",
+          "_type": "columns",
+          "columns": [
+            {
+              "_key": "c34c2d614537",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "e8d7a155bb05",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "4003e332f0220",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Pourquoi choisir un professionnel pour le montage de meuble? "
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "bfbd62847357",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "d0af560a3aaf0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "En confiant l'assemblage de meuble à un professionnel, vous assurez non seulement une "
+                    },
+                    {
+                      "_key": "d0af560a3aaf1",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "finition de haute qualité"
+                    },
+                    {
+                      "_key": "d0af560a3aaf2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", mais vous bénéficiez également de la "
+                    },
+                    {
+                      "_key": "d0af560a3aaf3",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "sécurité et de la fiabilité"
+                    },
+                    {
+                      "_key": "d0af560a3aaf4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " qu'apporte l'installation d'un expert."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "497ddfb24170",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "63e9fc34e2430",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Expertise et conseils"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "81cb8c8e36d8",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "a395c89cd2ab0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Les professionnels de "
+                    },
+                    {
+                      "_key": "a395c89cd2ab1",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "NeedHelp"
+                    },
+                    {
+                      "_key": "a395c89cd2ab2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " possèdent les compétences nécessaires pour monter vos achats avec précision. Si vous n'avez pas encore acheté vos produits, ils peuvent vous conseiller sur le choix des "
+                    },
+                    {
+                      "_key": "a395c89cd2ab3",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "gammes"
+                    },
+                    {
+                      "_key": "a395c89cd2ab4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " grâce à leur grande expertise."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "fcd782b27bcd",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "c30ba85d2fa30",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "2a82d80c55ae",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "f9817a9a4dc4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                }
+              ]
+            },
+            {
+              "_key": "3bf024a35014e8e1a58126e48c5e627d",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "95135154fd98",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "ece428ec5c43",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "15cbe3499c52",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "8c72136badeb",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Qualité et durabilité"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "c1f4b659283b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "89ded9b875c4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Les experts veillent à ce que chaque installation soit "
+                    },
+                    {
+                      "_key": "d59dc9eff6fd",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "parfaitement réalisée"
+                    },
+                    {
+                      "_key": "09d88f17b816",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ". Cette précision réduit et limites les risques liées aux dégradations futures."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "1a69b01d01a1",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "185b651ffd1b",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Garantie et assurance* "
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h4"
+                },
+                {
+                  "_key": "6f0c7dcb32e2",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "6fc58c2ec091",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Les professionnels vous garantissent un"
+                    },
+                    {
+                      "_key": "de213300cb1b",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": " travail de qualité"
+                    },
+                    {
+                      "_key": "60283ea1b1b1",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " et sont assurés en cas de problème ou de malfaçon. Vous êtes protégés en cas de dommages matériels pour vous offrir une "
+                    },
+                    {
+                      "_key": "fd4932f211a0",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "tranquillité d'esprit"
+                    },
+                    {
+                      "_key": "ed03036dd870",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " pendant vos travaux. "
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "135d05aee2d9",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "0ca246702ab4",
+                      "_type": "span",
+                      "marks": [
+                        "87693ddb56a1"
+                      ],
+                      "text": "*Voir les conditions"
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "87693ddb56a1",
+                      "_type": "internalLink",
+                      "reference": {
+                        "_ref": "f8db96f2-3d98-46ac-8bfc-a9469b6abe1d",
+                        "_type": "reference"
+                      }
+                    }
+                  ],
+                  "style": "normal"
+                }
+              ]
+            },
+            {
+              "_key": "e88180962cdb49c2819662d6d3f8f39b",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "048ba382ecbe",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "b0d8a37598f9",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Trois points essentiels"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "1be16d3829a9",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "0226f40a58ed0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Si vous décidez de réaliser vous-même l'installation, certaines recommandations sont à prendre en compte."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "2fa3917d66b4",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "aa586f9b39390",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Mesure et évaluation"
+                    },
+                    {
+                      "_key": "aa586f9b39391",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ": L'expertise d'un professionnel est recommandée pour une mesure précise."
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "2987b51e2b3c",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "0d4602c559920",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Assemblage"
+                    },
+                    {
+                      "_key": "0d4602c559921",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " : Montage du meuble sur son carton pour éviter d'abimer les sols"
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "4badcd560a2b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "433e523fb8b50",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Fixation"
+                    },
+                    {
+                      "_key": "433e523fb8b51",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ": fixer le meuble au mur pour éviter sa chute potentiel."
+                    }
+                  ],
+                  "level": 1,
+                  "listItem": "bullet",
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "14278f95d72e",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "5fbdbfaa65470",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Si vous préférez faire confiance à un professionnel, vous pouvez effectuer une demande en quelques clics.\n"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "b68f05dc2b0c",
+                  "_type": "cta",
+                  "route": {
+                    "_ref": "9cc7fc2c-7812-4616-aff3-c1efe8c7578f",
+                    "_type": "reference"
+                  },
+                  "title": "Trouver un professionnel",
+                  "type": "button_variant"
+                }
+              ]
+            }
+          ],
+          "size": 3
+        }
+      ]
+    },
+    {
+      "_key": "bc5388e29ebe",
+      "_type": "section",
+      "internalTitle": "faq",
+      "rows": [
+        {
+          "_key": "e3eb8237de4f",
+          "_type": "columns",
+          "columns": [
+            {
+              "_key": "2fa48be0a589",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "bb23773177ff",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "d902c1422fbf0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Foire aux questions — Montage de meuble NeedHelp"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h2"
+                },
+                {
+                  "_key": "56fd62b69c85",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "04235d14d6790",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Quand puis-je obtenir un rendez-vous pour le montage ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "f4c423b2fe54",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "dbdffa1287c70",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Dans la plupart des cas, un prestataire peut intervenir "
+                    },
+                    {
+                      "_key": "dbdffa1287c71",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "sous 24 à 48 heures"
+                    },
+                    {
+                      "_key": "dbdffa1287c72",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " selon votre disponibilité et votre zone géographique.\nAprès publication de votre besoin, vous recevez rapidement plusieurs propositions à comparer."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "2895b4cf40f7",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "e8b9738a69ef0",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Dois-je fournir les outils pour le montage ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "173648868df5",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "944dac6f39530",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Non, les prestataires NeedHelp viennent "
+                    },
+                    {
+                      "_key": "944dac6f39531",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "entièrement équipés"
+                    },
+                    {
+                      "_key": "944dac6f39532",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " : visseuse, niveau, tournevis, clés, protections…\nVous pouvez préciser la "
+                    },
+                    {
+                      "_key": "944dac6f39533",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "marque et le modèle du meuble"
+                    },
+                    {
+                      "_key": "944dac6f39534",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " (ex. IKEA, Maisons du Monde, Conforama) pour anticiper l’outillage nécessaire."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "baba5bc38158",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "6c14c9038a710",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Quel est le coût d’un montage de meuble ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "e96172adba92",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "94de52352af00",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Les montages standards (commodes, lits, bibliothèques…) coûtent en moyenne "
+                    },
+                    {
+                      "_key": "94de52352af01",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "entre 39 et 59 € / heure"
+                    },
+                    {
+                      "_key": "94de52352af02",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ".\nLes projets plus complexes (dressing, cuisine) font l’objet d’un "
+                    },
+                    {
+                      "_key": "94de52352af03",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "forfait clair"
+                    },
+                    {
+                      "_key": "94de52352af04",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", validé avant l’intervention.\n"
+                    },
+                    {
+                      "_key": "89fca49c3249",
+                      "_type": "span",
+                      "marks": [
+                        "9436ecc8e72a"
+                      ],
+                      "text": "Consultez le guide complet des tarifs de montage de meubles "
+                    },
+                    {
+                      "_key": "f03ee0e8056f",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "pour connaître les fourchettes de prix selon la taille et le type de meuble."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "9436ecc8e72a",
+                      "_type": "externalLink",
+                      "blank": true,
+                      "href": "https://www.needhelp.com/content/article/montage-meuble"
+                    }
+                  ],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "60fb5f8a1a32",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "5205e73a7d6c0",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Comment se déroule la prestation ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "b1e14d4af888",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "1cda8a457ab30",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Vous "
+                    },
+                    {
+                      "_key": "1cda8a457ab31",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "décrivez votre besoin"
+                    },
+                    {
+                      "_key": "1cda8a457ab32",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " sur NeedHelp, "
+                    },
+                    {
+                      "_key": "1cda8a457ab33",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "choisissez un créneau"
+                    },
+                    {
+                      "_key": "1cda8a457ab34",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", puis recevez des "
+                    },
+                    {
+                      "_key": "1cda8a457ab35",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "propositions de prestataires proches"
+                    },
+                    {
+                      "_key": "1cda8a457ab36",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " de chez vous.\nUne fois le pro sélectionné, vous "
+                    },
+                    {
+                      "_key": "1cda8a457ab37",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "validez la prestation"
+                    },
+                    {
+                      "_key": "1cda8a457ab38",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " et le "
+                    },
+                    {
+                      "_key": "1cda8a457ab39",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "paiement est sécurisé"
+                    },
+                    {
+                      "_key": "1cda8a457ab310",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "5faa5470e9ad",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "d95fa948c10b0",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Comment choisir le bon prestataire ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "bf68b5bc8757",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "dc3ddcbaf9470",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Chaque prestataire dispose d’un "
+                    },
+                    {
+                      "_key": "dc3ddcbaf9471",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "profil complet"
+                    },
+                    {
+                      "_key": "dc3ddcbaf9472",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", avec "
+                    },
+                    {
+                      "_key": "dc3ddcbaf9473",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "avis vérifiés"
+                    },
+                    {
+                      "_key": "dc3ddcbaf9474",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", "
+                    },
+                    {
+                      "_key": "dc3ddcbaf9475",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "photos de réalisations"
+                    },
+                    {
+                      "_key": "dc3ddcbaf9476",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " et "
+                    },
+                    {
+                      "_key": "dc3ddcbaf9477",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "badges de confiance"
+                    },
+                    {
+                      "_key": "dc3ddcbaf9478",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " (identité vérifiée, assurance, expérience).\nVous pouvez ainsi comparer les offres et choisir en toute transparence."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "5534b763c559",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "b815e3be45390",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Que faire en cas de problème ou de dommage ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "7b797f47f590",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "1ca49342cc0b0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Toutes les prestations sont "
+                    },
+                    {
+                      "_key": "1ca49342cc0b1",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "assurées par AXA"
+                    },
+                    {
+                      "_key": "1ca49342cc0b2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", pour une prise en charge simple et rapide en cas de dommage matériel.\nSi le prestataire ne vous convient pas avant l’intervention, notre équipe peut vous "
+                    },
+                    {
+                      "_key": "1ca49342cc0b3",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "proposer un autre professionnel"
+                    },
+                    {
+                      "_key": "1ca49342cc0b4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " sans frais.\n"
+                    },
+                    {
+                      "_key": "80bc1340d5a3",
+                      "_type": "span",
+                      "marks": [
+                        "em",
+                        "50413c3b9027"
+                      ],
+                      "text": "Lisez notre page Assurance AXA et garantie “Satisfait ou Refait”."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "50413c3b9027",
+                      "_type": "internalLink",
+                      "reference": {
+                        "_ref": "f8db96f2-3d98-46ac-8bfc-a9469b6abe1d",
+                        "_type": "reference"
+                      }
+                    }
+                  ],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "62516c865cbf",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "89588ec051f10",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Pouvez-vous fixer les meubles au mur ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "04a24e679fc0",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "16477038e81f0",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Oui, la "
+                    },
+                    {
+                      "_key": "16477038e81f1",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "fixation murale"
+                    },
+                    {
+                      "_key": "16477038e81f2",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " est proposée par la plupart des prestataires NeedHelp, selon la nature de vos murs (placo, brique, béton…).\nElle est fortement recommandée pour les meubles hauts ou lourds (armoires, éléments de cuisine, bibliothèques)."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                }
+              ]
+            },
+            {
+              "_key": "ec1d14da0d97",
+              "_type": "contentBlock",
+              "content": [
+                {
+                  "_key": "cc832d66c781",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "84b849d961a3",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "f6b045177937",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "13f3aad3a068",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "4560aee76fbb",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "9d164129f5b6",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ""
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "normal"
+                },
+                {
+                  "_key": "7eac1c207826",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "7f51c5c1f217",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Que devient l’emballage après le montage ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "062d2c7a8379",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "c9976ab3bf82",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Le "
+                    },
+                    {
+                      "_key": "35076cc5dc57",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "pliage et regroupement des cartons"
+                    },
+                    {
+                      "_key": "bb6b642801c4",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " est inclus dans la prestation.\nL’"
+                    },
+                    {
+                      "_key": "5276752dcfb6",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "évacuation"
+                    },
+                    {
+                      "_key": "a4e609ea6887",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " complète peut être ajoutée en option, notamment pour les gros meubles."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "98208240c6af",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "31e2c1f4fa6d",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Faites-vous le montage de cuisines ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "c7a21b94dd1a",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "8818fec40e23",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Oui, nos prestataires réalisent le "
+                    },
+                    {
+                      "_key": "576e507e1e76",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "montage et la pose de cuisines en kit"
+                    },
+                    {
+                      "_key": "bf12647cc2fa",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " (IKEA, Brico Dépôt, Castorama, etc.), hors raccordements eau et électricité.\nPour ces étapes, un artisan qualifié peut être recommandé via NeedHelp."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "00e011fa6cca",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "cd7a1c960b42",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Puis-je faire appel à NeedHelp pour d’autres services ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "9daa4d49daf9",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "64ff6d764f1c",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Oui ! En complément du montage, nos prestataires assurent :\n– la "
+                    },
+                    {
+                      "_key": "7b6813fe7429",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "pose d’étagères et tringles"
+                    },
+                    {
+                      "_key": "1b14f0db2b03",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\n– les "
+                    },
+                    {
+                      "_key": "7e337148e3bb",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "petits travaux de bricolage"
+                    },
+                    {
+                      "_key": "97fe51a8b5ab",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\n– les "
+                    },
+                    {
+                      "_key": "2ea77231f209",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "déménagements légers"
+                    },
+                    {
+                      "_key": "50e72355a30b",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\n– le "
+                    },
+                    {
+                      "_key": "06c0db15a587",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "montage de cuisine ou dressing complet"
+                    },
+                    {
+                      "_key": "e40c36151f35",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "\n"
+                    },
+                    {
+                      "_key": "dc86e53ff954",
+                      "_type": "span",
+                      "marks": [
+                        "6dcec40ccca0"
+                      ],
+                      "text": "🔧 Parcourez tous les services disponibles près de chez vous."
+                    }
+                  ],
+                  "markDefs": [
+                    {
+                      "_key": "6dcec40ccca0",
+                      "_type": "internalLink",
+                      "reference": {
+                        "_ref": "0982c4e1-f215-43d3-90c0-c67e25c0c70a",
+                        "_type": "reference"
+                      }
+                    }
+                  ],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "34b836d577c7",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "31b4ee6e0042",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Comment sont protégées mes données et mon paiement ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "86c5c6f29eb6",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "87553e7c7490",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Toutes les transactions passent par une "
+                    },
+                    {
+                      "_key": "1d966616e722",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "interface sécurisée"
+                    },
+                    {
+                      "_key": "ff3629b01057",
+                      "_type": "span",
+                      "marks": [],
+                      "text": ", conforme aux standards PCI DSS.\nAucune donnée bancaire n’est transmise au prestataire."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                },
+                {
+                  "_key": "0ec6daaedd71",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "4488552f4f6d",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "Puis-je modifier ou annuler ma demande ?"
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "h3"
+                },
+                {
+                  "_key": "c62dfd92b00b",
+                  "_type": "block",
+                  "children": [
+                    {
+                      "_key": "58bba3714050",
+                      "_type": "span",
+                      "marks": [],
+                      "text": "Oui, tant que vous n’avez pas confirmé un prestataire, vous pouvez "
+                    },
+                    {
+                      "_key": "7e52cabb41c7",
+                      "_type": "span",
+                      "marks": [
+                        "strong"
+                      ],
+                      "text": "modifier ou annuler"
+                    },
+                    {
+                      "_key": "6ed8ea87a82d",
+                      "_type": "span",
+                      "marks": [],
+                      "text": " votre demande sans frais.\nUne fois validée, un simple message au pro suffit pour ajuster le créneau."
+                    }
+                  ],
+                  "markDefs": [],
+                  "style": "blockquote"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_key": "d3215009a883",
+      "_type": "section",
+      "internalTitle": "Trust",
+      "rows": [
+        {
+          "_key": "18be5ceaafa7",
+          "_type": "trustPilotWidget",
+          "locale": "fr-FR"
+        }
+      ]
+    }
+  ],
+  "description": "Besoin d’un monteur rapidement ? Prestataires vérifiés, assurance AXA, devis gratuit. Intervention sous 24–48 h.",
+  "headTitle": "Monteur de meubles près de chez vous – dès 39€ | NeedHelp",
+  "inSitemap": false,
+  "locales": [
+    "fr-fr",
+    "fr-ch",
+    "fr-be"
+  ],
+  "pageCategory": {
+    "_ref": "4cc2af8c-a1b9-4100-b0ce-c19b7ec0be19",
+    "_type": "reference"
+  },
+  "pageType": "landing",
+  "slug": {
+    "_type": "slug",
+    "current": "lp/montage-meuble"
+  },
+  "title": "FR MOBILIER Meuble"
+}

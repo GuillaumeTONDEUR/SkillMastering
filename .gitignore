@@ -1,0 +1,10 @@
+.research/
+.tmp-skills/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,38 @@
+{
+  "skill_name": "churn-reactivation-strategist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "J'ai besoin que tu exécutes le workflow churn reactivation strategist sur un cas NeedHelp réaliste. Donne-moi directement l'output actionnable, pas un plan.",
+      "expected_output": "A concrete deliverable aligned with the skill workflow, with assumptions and validation status.",
+      "files": [],
+      "expectations": [
+        "The answer executes the workflow instead of explaining it.",
+        "The output is usable by a solo Growth Manager.",
+        "The final section states validation performed and remaining blockers."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Cas ambigu: j'ai des données / notes partielles et je veux avancer sur churn reactivation strategist sans faire 10 allers-retours. Priorise et batch les actions.",
+      "expected_output": "A batched recommendation with explicit assumptions and no unnecessary intermediate questions.",
+      "files": [],
+      "expectations": [
+        "The answer batches actions by priority.",
+        "The answer identifies missing inputs without blocking if reasonable assumptions are possible.",
+        "The answer avoids generic theory."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Vérifie si ce que tu proposes pour churn reactivation strategist est vraiment prêt à exécuter ou s'il faut validation humaine.",
+      "expected_output": "A validation-focused output separating ready-to-run items from items needing human validation.",
+      "files": [],
+      "expectations": [
+        "The answer separates ready-to-execute and needs-validation actions.",
+        "The answer flags spend, SEO, CRM, tracking, or reporting risks when relevant."
+      ]
+    }
+  ],
+  "source_description": "Conçoit des stratégies de réactivation pour les utilisateurs dormants NeedHelp, côté client ET prestataire. Déclencher quand l'utilisateur dit \"réactivation\", \"win-back\", \"utilisateurs dormants\", \"churn\", \"inactifs\", \"relancer les dormants\", \"campagne de réengagement\", \"prestataires inactifs\", \"clients perdus\"."
+}

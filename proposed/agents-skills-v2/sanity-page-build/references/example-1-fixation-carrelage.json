@@ -1,0 +1,27 @@
+{
+  "_note": "Exemple 1 — Page how-to (fixation patère sur carrelage). Utile pour le pattern article SEO avec : menu, heroV2, En bref, sections h3/h4, tableaux comparatifs, FAQ, sources, about.",
+  "_type": "page",
+  "pageType": "seo",
+  "inSitemap": true,
+  "locales": ["fr-fr", "fr-ch", "fr-be"],
+  "title": "FR FIXATION Fixation Patère",
+  "headTitle": "Comment Fixer une Patère sur du Carrelage : Avec ou Sans Perçage",
+  "description": "Fixer sur du carrelage sans le casser en 2026 : Molly ou Fischer, carreau creux vs plein, options sans percer, prix artisan 50 à 120 €. Guide pratique complet.",
+  "slug": { "_type": "slug", "current": "article/fixation-murale-carrelage" },
+  "pageCategory": { "_ref": "b9c41699-a08d-4a4f-8c28-0c1c159c552e", "_type": "reference" },
+  "_patterns_observed": {
+    "menu_section": "section.internalTitle='menu' avec breadcrumb (spans + internalLink marks)",
+    "hero_v2": "title + content (paragraphe intro) + image + searchBarBlock.hasSearchBar=false + trustPilotWidgetBlock.hasTrustPilotWidget=false",
+    "en_bref": "section avec title='En bref : ...' + bullets strong+text + CTA button_outlined",
+    "h3_with_blockquote": "Style 'h3' pour sous-titre + 'blockquote' pour note/citation",
+    "table_block": "_type='table' dans columns[], rows[] avec tableRow et cells[]",
+    "tile_list_projet": "section.internalTitle='projet' avec 4 tiles standard (étapes NeedHelp) + CTA 'Démarrer un projet'",
+    "faq_section": "section.internalTitle='faq' avec alternance h3 question / blockquote réponse",
+    "common_block_ref": "section avec _ref vers un commonBlockReference (sujets liés)",
+    "about_article": "section finale avec 2 columns : Sources & Références (bullets externalLink) | À propos (auteur, date, mise à jour)",
+    "cta_final": "section 'Passez à l'action' avec paragraphe + span strong+internalLink"
+  },
+  "_route_refs_used": {
+    "cta_devis_wall_mounting": "7d30552e-7ad8-45ca-a0b2-288a5835998a"
+  }
+}

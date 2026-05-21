@@ -1,0 +1,38 @@
+{
+  "skill_name": "newsletter-pipeline",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "J'ai besoin que tu exécutes le workflow newsletter pipeline sur un cas NeedHelp réaliste. Donne-moi directement l'output actionnable, pas un plan.",
+      "expected_output": "A concrete deliverable aligned with the skill workflow, with assumptions and validation status.",
+      "files": [],
+      "expectations": [
+        "The answer executes the workflow instead of explaining it.",
+        "The output is usable by a solo Growth Manager.",
+        "The final section states validation performed and remaining blockers."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Cas ambigu: j'ai des données / notes partielles et je veux avancer sur newsletter pipeline sans faire 10 allers-retours. Priorise et batch les actions.",
+      "expected_output": "A batched recommendation with explicit assumptions and no unnecessary intermediate questions.",
+      "files": [],
+      "expectations": [
+        "The answer batches actions by priority.",
+        "The answer identifies missing inputs without blocking if reasonable assumptions are possible.",
+        "The answer avoids generic theory."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Vérifie si ce que tu proposes pour newsletter pipeline est vraiment prêt à exécuter ou s'il faut validation humaine.",
+      "expected_output": "A validation-focused output separating ready-to-run items from items needing human validation.",
+      "files": [],
+      "expectations": [
+        "The answer separates ready-to-execute and needs-validation actions.",
+        "The answer flags spend, SEO, CRM, tracking, or reporting risks when relevant."
+      ]
+    }
+  ],
+  "source_description": "Orchestre la chaîne complète de création d'une newsletter NeedHelp — idées → contenu → HTML (v1 full OU v2 body-only A/B) → tests automatisés → visuels Canva → fichier prêt Braze. Déclencher quand l'utilisateur veut \"générer une newsletter complète\", \"pipeline newsletter\", \"tout créer d'un coup\", \"idée + contenu + HTML\", \"faire la newsletter de A à Z\", \"A/B test newsletter\", \"pipeline de test newsletter\", ou donne un sujet et veut le résultat final directement. Peut traiter plusieurs sujets..."
+}

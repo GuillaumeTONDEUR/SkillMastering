@@ -1,0 +1,36 @@
+{
+  "_note": "Exemple 2 — Page guide de prix (prix meuble salle de bain sur mesure). Utile pour le pattern page informationnelle avec orientation tarifaire : hero + sommaire (commonBlockReference) + sections prix h2/h3 + tableaux tarifs + tileList étapes + FAQ + CTA devis.",
+  "_type": "page",
+  "pageType": "seo",
+  "inSitemap": true,
+  "locales": ["fr-fr", "fr-ch", "fr-be"],
+  "title": "FR PRIX Meuble Salle de Bain Sur Mesure",
+  "headTitle": "Prix d'un Meuble de Salle de Bain Sur Mesure : Budget & Devis 2026",
+  "description": "Meuble SDB sur mesure : 800 à 3 500 € selon matériaux, taille et finitions. Guide complet des prix avec tableaux comparatifs, étapes, et devis personnalisé.",
+  "slug": { "_type": "slug", "current": "article/prix-meuble-salle-de-bain-sur-mesure" },
+  "pageCategory": { "_ref": "b9c41699-a08d-4a4f-8c28-0c1c159c552e", "_type": "reference" },
+  "_patterns_observed": {
+    "menu_section": "section.internalTitle='menu' avec breadcrumb (spans + internalLink marks) vers catégorie parente",
+    "hero_v2": "title + content paragraphe (accroche + fourchette prix) + image + pas de searchBar + pas de trustpilot",
+    "sommaire_block": "section avec commonBlockReference → _ref vers un document sommaire partagé (ex: 'fdbb66e5-7c8a-4251-a426-7a46a3c4374a')",
+    "prix_section_h2": "section avec title='Prix' + h2 + paragraphes intro + tableaux tarifs (columns[], rows[])",
+    "table_prix": "_type='table' avec header 'Prestation / Fourchette basse / Fourchette haute / Moyenne' — toujours 3-4 colonnes",
+    "matériaux_section": "h3 avec liste des matériaux (bullets) + prix indicatifs en texte + strong sur les chiffres",
+    "étapes_tileList": "section 'projet' avec 4 tiles : Publiez votre demande / Recevez des devis / Choisissez votre pro / Laissez un avis — réutilisable sur toutes pages prix",
+    "cta_devis_section": "section 'cta' avec paragraphe + button_outlined vers route devis spécifique (ex: ebd9676f-1aae-4459-94bf-341fd1d09fcf pour meuble sur mesure)",
+    "faq_section": "section.internalTitle='faq' alternance h3 question / blockquote réponse — 5 à 8 Q&R",
+    "common_block_ref_related": "section finale avec _ref vers block sujets liés (pages prix connexes)",
+    "about_article": "section finale 2 columns : Sources (externalLink vers fournisseurs/artisans) | À propos (auteur, date publication, dernière mise à jour)"
+  },
+  "_route_refs_used": {
+    "cta_devis_custom_furniture": "ebd9676f-1aae-4459-94bf-341fd1d09fcf",
+    "custom_furniture_page": "da00523b-25db-4b64-9551-71345f4b6d3e",
+    "sommaire_common_block": "fdbb66e5-7c8a-4251-a426-7a46a3c4374a"
+  },
+  "_différences_vs_example_1": {
+    "pas_de_en_bref": "Remplacé par un sommaire (commonBlockReference)",
+    "focus_prix": "Tableaux tarifs dominants vs tableaux comparatifs techniques dans exemple 1",
+    "cta_plus_agressif": "Multiple CTA devis dans la page vs 1 seul CTA final dans exemple 1",
+    "structure_h2": "Sections principales en h2 (Prix, Matériaux, Étapes) vs h3 dans exemple 1"
+  }
+}

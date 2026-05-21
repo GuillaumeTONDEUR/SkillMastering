@@ -1,0 +1,27 @@
+[
+  {
+    "query": "Peux-tu faire le workflow seo qat writer complet pour NeedHelp et me sortir les actions prêtes à utiliser ?",
+    "should_trigger": true,
+    "reason": "Direct execution request."
+  },
+  {
+    "query": "J'ai un cas NeedHelp proche de seo qat writer, je veux une décision actionnable et pas de théorie.",
+    "should_trigger": true,
+    "reason": "NeedHelp domain workflow with actionability requirement."
+  },
+  {
+    "query": "Explique-moi en général ce qu'est un bon skill Claude/Codex.",
+    "should_trigger": false,
+    "reason": "Generic education, not this workflow."
+  },
+  {
+    "query": "Quelle est la date d'aujourd'hui ?",
+    "should_trigger": false,
+    "reason": "Simple factual lookup."
+  },
+  {
+    "query": "Fais-moi une recommandation marketing générique sans contexte NeedHelp.",
+    "should_trigger": false,
+    "reason": "Generic advice, no specific workflow."
+  }
+]
